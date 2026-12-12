@@ -8499,34 +8499,34 @@ export const mockArticleDetails = [{
   "_id": {
     "$oid": "6b1c39b899d993876b4148c5"
   },
-  "type": "command",
+  "type": "text",
   "asc_index": 0,
-  "title": "Step 1: Set Up Your Key & SDK",
-  "value": "pip install -U google-genai\nexport GEMINI_API_KEY=\"your-api-key-here\"",
-  "before_description": "Store your API key in an environment variable (GEMINI_API_KEY or GOOGLE_API_KEY) so you never hardcode it into your files. Note that if your key was created directly inside Google Cloud Vertex AI Express Mode rather than Google AI Studio, pass vertexai=True when initializing the client.",
+  "title": "1. Understanding LLM",
+  "value": "\nExamples include:\n\nChatGPT\nOpenAI's conversational AI product.\n\nClaude\nAnthropic's AI assistant.\n\nGemini\nGoogle's AI model family and assistant.\n\nLlama\nMeta's family of language models.",
+  "before_description": "LLM stands for Large Language Model.\n\nIt is an AI model trained on large amounts of text and other data to understand and generate human-like language.",
   "after_description": null,
   "createdAt": {
     "$date": "2026-12-11T17:58:16.478Z"
   },
   "updatedAt": {
-    "$date": "2026-12-11T17:58:16.478Z"
+    "$date": "2026-12-12T15:12:09.386Z"
   }
 },
 {
   "_id": {
     "$oid": "6b1c39c999d993876b4148c6"
   },
-  "type": "code",
+  "type": "image",
   "asc_index": 1,
-  "title": "Step 2: Make Your First LLM Call",
-  "value": "from google import genai\n\n# Automatically reads GEMINI_API_KEY from your environment\n# If using a Vertex AI Express key, use: genai.Client(vertexai=True, api_key=\"YOUR_KEY\")\nclient = genai.Client()\n\nresponse = client.models.generate_content(\n    model=\"gemini-3.8-flash\",\n    contents=\"Explain how an LLM works in 3 short bullet points.\"\n)\n\nprint(response.text)\n",
-  "before_description": "",
-  "after_description": "",
+  "title": "2. How does an LLM work?",
+  "value": "1797088450560-Screenshot-2026-12-12-at-21.43.53.png",
+  "before_description": "Let's use a simple example.\n\nImagine you send this prompt:\nWhat is the capital city of Japan?\n\nAn LLM processes your input and predicts the next token based on patterns learned during training.\n\nConceptually:",
+  "after_description": "The important concept is that an LLM does not simply search a database for the answer. It generates a response based on learned patterns and the information available in its context.\n\nThis is why LLMs can sometimes produce incorrect information, even when the response sounds convincing. This is commonly called a hallucination.",
   "createdAt": {
     "$date": "2026-12-11T17:58:33.961Z"
   },
   "updatedAt": {
-    "$date": "2026-12-11T17:58:33.961Z"
+    "$date": "2026-12-12T15:14:37.454Z"
   }
 },
 {
@@ -8535,14 +8535,235 @@ export const mockArticleDetails = [{
   },
   "type": "text",
   "asc_index": 2,
-  "title": "Step 3: Core LLM Concepts to Practice Next",
-  "value": "Once your first call works, build small scripts around these four building blocks:\n1. System Instructions & Temperature: Pass a config object to control tone, role, and creativity (temperature=0.0 for factual tasks, higher for brainstorming).\n2. Streaming & Multi-Turn Chat: Use generate_content_stream to print tokens as they arrive, and client.chats.create() to maintain conversation history automatically.\n3. Structured JSON Output: Enforce a strict JSON schema (using Pydantic in Python or Zod in JS) so your app can reliably parse LLM responses into databases or UI components.\n4. Tool / Function Calling & RAG: Give the model access to custom functions (like querying an API or database) or feed retrieved document chunks into the prompt to answer questions over your own data",
+  "title": "3. Important LLM terminology",
+  "value": "Term:Meaning\nToken:\tA unit of text processed by a model\nContext window:\tMaximum amount of context a model can process\nInference:\tUsing a trained model to generate output\nTraining:\tTeaching a model patterns using data\nEmbedding:\tNumerical representation of information\nTemperature:\tControls randomness in generation\nHallucination:\tGenerated information that is incorrect or unsupported\nFine-tuning:\tFurther training a model for a particular purpose",
   "before_description": "",
   "after_description": "",
   "createdAt": {
     "$date": "2026-12-11T17:58:54.294Z"
   },
   "updatedAt": {
-    "$date": "2026-12-11T17:58:54.294Z"
+    "$date": "2026-12-12T15:18:18.184Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d660308f3f569179ddda6"
+  },
+  "type": "image",
+  "asc_index": 3,
+  "title": "4. How does this fit into your Node.js architecture?",
+  "value": "1797088748443-Screenshot-2026-12-12-at-21.43.05.png",
+  "before_description": "As a software engineer, we probably already understand API integration.\n\nAn LLM can be integrated into an application just like another external service.",
+  "after_description": "For example, you could build:\n- AI customer support applications.\n- Intelligent document processing.\n- AI-powered search engines.\n- Automated code review systems.\n- AI agents that interact with external APIs.\nThis is where your existing backend, database, cloud, and distributed-system knowledge becomes valuable.",
+  "createdAt": {
+    "$date": "2026-12-12T15:19:31.302Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:19:31.302Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d688a08f3f569179ddda7"
+  },
+  "type": "text",
+  "asc_index": 4,
+  "title": "Tokens, Tokenisation, Context Windows & Transformer Architecture",
+  "value": "we'll go deeper into how that actually works.\n\nSince we have a strong software engineering background, I'll explain these concepts using programming examples and system architecture.",
+  "before_description": "",
+  "after_description": "",
+  "createdAt": {
+    "$date": "2026-12-12T15:30:18.673Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:30:18.673Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d691e08f3f569179ddda8"
+  },
+  "type": "image",
+  "asc_index": 5,
+  "title": "5 What is a Token?",
+  "value": "1797089564664-Screenshot-2026-12-12-at-22.01.31.png",
+  "before_description": "A token is a unit of text that an LLM processes.\n\nA token is not necessarily a complete word. It can be:\n- A complete word.\n- Part of a word.\n- Punctuation.\n- A number or symbol.\n- A combination of characters.\nFor example, consider this sentence:\nI love programming with TypeScript.\n\nA tokenizer might split it into tokens similar to:",
+  "after_description": "Illustrative token split only. Actual tokenisation depends on the model and tokenizer.\nNotice that TypeScript could be split into multiple tokens.\n\nImportant: One token does not equal one word.\n\nFor English text, a rough estimation is:\n- 1 token ≈ 0.75 words.\n- 100 tokens ≈ 75 words.\n- 1,000 tokens ≈ 750 words.\nThese are estimates, not fixed conversions.",
+  "createdAt": {
+    "$date": "2026-12-12T15:32:46.778Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:32:46.778Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d697b08f3f569179ddda9"
+  },
+  "type": "image",
+  "asc_index": 6,
+  "title": "What is Tokenisation?",
+  "value": "1797089635792-Screenshot-2026-12-12-at-22.03.38.png",
+  "before_description": "Tokenisation is the process of converting text into tokens that the model can process.\n\nLet's look at the processing pipeline.",
+  "after_description": "Why convert text into numbers?\n\nBecause neural networks operate on numerical data, not directly on human-readable text.",
+  "createdAt": {
+    "$date": "2026-12-12T15:34:19.557Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:34:19.557Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d698d08f3f569179dddaa"
+  },
+  "type": "command",
+  "asc_index": 7,
+  "title": "Practical example: Node.js",
+  "value": "npm install tiktoken",
+  "before_description": "You can experiment with tokenisation using the tiktoken library.",
+  "after_description": "",
+  "createdAt": {
+    "$date": "2026-12-12T15:34:37.202Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:34:37.202Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d699a08f3f569179dddab"
+  },
+  "type": "code",
+  "asc_index": 8,
+  "title": "",
+  "value": "import { get_encoding } from \"tiktoken\";\n\nconst encoder = get_encoding(\"cl100k_base\");\n\nconst message = \"Hello, how are you?\";\n\nconst tokens = encoder.encode(message);\n\nconsole.log(\"Token IDs:\", tokens);\nconsole.log(\"Token count:\", tokens.length);\n\nencoder.free();",
+  "before_description": "Typescript code:",
+  "after_description": "Note: cl100k_base is a particular tokenizer encoding. It is not necessarily the tokenizer used by every current LLM.",
+  "createdAt": {
+    "$date": "2026-12-12T15:34:50.514Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:34:59.502Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d6a2508f3f569179dddac"
+  },
+  "type": "image",
+  "asc_index": 9,
+  "title": "What is a Context Window?",
+  "value": "1797089828441-Screenshot-2026-12-12-at-22.06.44.png",
+  "before_description": "This is one of the most important concepts for software architects.\n\nA context window is the maximum amount of token context a model can handle in a single request.\n\nImagine you are chatting with an AI assistant.\n\nConversation:\n1. You ask a question.\n2. AI answers.\n3. You ask another question.\n4. AI considers the relevant conversation history.\n5. AI generates another answer.\nThe model may receive the previous conversation as part of its context.",
+  "after_description": "Why does this matter in software architecture?\nImagine you are building an AI customer support system.\n\nA customer uploads:\n- 20 PDF documents.\n- 5 years of transaction history.\n- 100 previous support conversations.\nYou cannot simply send everything to the LLM in every request.\n\nProblems include:\n- Context window limitations.\n- Increased API costs.\n- Higher response latency.\n- More irrelevant information.\n- Potentially worse answers.\n",
+  "createdAt": {
+    "$date": "2026-12-12T15:37:09.846Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:38:11.316Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d6b0f08f3f569179dddad"
+  },
+  "type": "text",
+  "asc_index": 10,
+  "title": "What is Transformer Architecture?",
+  "value": "Attention Is All You Need\nVaswani et al. (2017)\nhttps://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+  "before_description": "Now we reach the most important technical concept.\n\nMost modern LLMs are based on the Transformer architecture, introduced in the 2017 research paper:",
+  "after_description": "Before Transformers, many language models relied on recurrent neural networks (RNNs) and LSTMs to process sequences.\n\nTransformers introduced an attention-based architecture that can model relationships between tokens efficiently.",
+  "createdAt": {
+    "$date": "2026-12-12T15:41:03.444Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T15:41:58.808Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d6bc208f3f569179dddae"
+  },
+  "type": "image",
+  "asc_index": 11,
+  "title": "4.1 Self-Attention",
+  "value": "1797090228094-Screenshot-2026-12-12-at-22.13.11.png",
+  "before_description": "Self-attention allows the model to determine which other tokens are relevant when processing a particular token.\nConsider:\nThe developer put the application on the server because it was ready.\nWhat does \"it\" refer to?\nThe model uses relationships between words and surrounding context to help interpret the sentence.\nFor example:",
+  "after_description": "",
+  "createdAt": {
+    "$date": "2026-12-12T15:44:02.491Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T17:18:05.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d820508f3f569179dddaf"
+  },
+  "type": "image",
+  "asc_index": 12,
+  "title": "4.2 Query, Key and Value (Q, K, V)",
+  "value": "1797095898570-Screenshot-2026-12-12-at-23.47.30.png",
+  "before_description": "This is a core Transformer concept.\n\nSelf-attention uses three important vectors:\nComponent\tPurpose\nQuery (Q)\tWhat information am I looking for?\nKey (K)\tWhat information do I contain?\nValue (V)\tWhat information can I provide?",
+  "after_description": "Understand the concept:\n1. Query is compared against Keys.\n2. The model calculates attention scores.\n3. Softmax converts scores into weights.\n4. The weights determine how Values are combined.",
+  "createdAt": {
+    "$date": "2026-12-12T17:19:01.062Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T17:19:01.062Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d826208f3f569179dddb0"
+  },
+  "type": "image",
+  "asc_index": 13,
+  "title": "4.3 Transformer architecture overview",
+  "value": "1797096013138-gDu8YSZHy5kkKxpdmab_ybN_pkj0W5UVJQK9RJEPr-aPyVxK4ZRM48CY5BQC0l3ZG4UdHvVvNjlYRMMdr0C0i5cvkk-TTDyu6DCfkPhbzxI75MFCcFsCMwbXoINVXi59puFkk2ASbBAlfW0mkeNVJss76AKTIroJ3Bcp8DR4B6bOnUZK8PQnceS79zjSPdz9.jpeg",
+  "before_description": "",
+  "after_description": "A simplified decoder-only Transformer (used by many generative LLMs) works like this:\n1. Tokenisation: converts text into token IDs.\n2. Embedding: converts token IDs into numerical vectors.\n3. Positional information: represents token order.\n4. Self-attention: processes relationships between tokens.\n5. Feed-forward networks: further transform representations.\n6. Output layer: calculates probabilities for possible next tokens.\n7. Sampling/selection: selects the next token and repeats generation.\nOne important distinction: the Transformer is the neural network architecture; an LLM is a trained model built using an architecture and learned parameters.",
+  "createdAt": {
+    "$date": "2026-12-12T17:20:34.219Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T17:20:34.219Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d82ef08f3f569179dddb1"
+  },
+  "type": "image",
+  "asc_index": 14,
+  "title": "5. How does an LLM generate a response?",
+  "value": "1797096165031-Screenshot-2026-12-12-at-23.52.23.png",
+  "before_description": "Let's put everything together.\n\nSuppose you send:\nExplain microservices architecture.\n\nThe model generates a response token by token.",
+  "after_description": "This process is called autoregressive generation.\n\nThe model continues until it reaches a stopping condition, such as an end-of-response token or output limit.",
+  "createdAt": {
+    "$date": "2026-12-12T17:22:55.455Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T17:22:55.455Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1d83b408f3f569179dddb2"
+  },
+  "type": "text",
+  "asc_index": 15,
+  "title": "6. Important concepts for Software Architects",
+  "value": "There are three additional concepts worth knowing.\n\nA. Temperature\n\nControls randomness in token selection.\nTemperature\tTypical behaviour\n0\tMore predictable output\n0.3\tRelatively consistent\n0.7\tMore varied\n1.0\tMore randomness\n\nThese are illustrative settings, not universal behavioural guarantees.\n\nB. KV Cache\n\nKV Cache stores previously calculated Key and Value representations during generation.\n\nWhy is this important?\n\nWithout caching, the model would repeatedly calculate attention information for previous tokens. KV caching can reduce repeated computation and improve generation speed.\n\nC. Attention complexity\n\nTraditional full self-attention has computational complexity that grows approximately quadratically with sequence length.\n\nFor a sequence of length (n):\n=====\nO(n^2)\n=====\n\nThis is one reason long context windows can be expensive.",
+  "before_description": "",
+  "after_description": "",
+  "createdAt": {
+    "$date": "2026-12-12T17:26:12.971Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T17:26:43.879Z"
   }
 }]

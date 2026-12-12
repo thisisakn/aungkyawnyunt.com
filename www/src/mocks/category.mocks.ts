@@ -47,8 +47,8 @@ export const mockCategories = [{
   "_id": {
     "$oid": "6724fd9234248f82a9c712e4"
   },
-  "name": "test",
-  "description": "DevOps Engineering",
-  "meta": "PHP tutorial, PHP exercise, PHP sharing.",
+  "name": "AI",
+  "description": "Artificial Intelligent",
+  "meta": "AI, LLM tutorials.",
   "parent_id": 3
 }]
