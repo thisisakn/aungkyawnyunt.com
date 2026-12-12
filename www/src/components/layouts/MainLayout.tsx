@@ -99,7 +99,7 @@ export default function MainLayout({ children, ...props }: IMainLayout) {
                 <Link href="/category/aws">
                   AWS
                 </Link>
-                 <Link href="/category/artificialintelligence">
+                 <Link href="/category/ai">
                   AI
                 </Link>
                 <Link href="/category/devops">

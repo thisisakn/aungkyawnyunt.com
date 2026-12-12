@@ -7,7 +7,7 @@ export class GetAllArticlesByCategoryValidator extends Validator {
     const { req: { body: { categoryName } } } = input;
 
     this.input(categoryName, 'categoryName')
-      .minLength(3, 'Title should be at lease 3 characters')
+      .minLength(2, 'Title should be at lease 3 characters')
       .required()
       .custom(async () => {
         let query: any[] = [];
