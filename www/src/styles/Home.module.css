@@ -315,6 +315,24 @@
 }
 
 @media only screen and (max-width: 600px) {
+  .divInnerLatest{
+  display:flex;
+  flex-direction:column;
+  justify-content:center; 
+  align-items:center;
+  width:100%;
+}
+.divTitleLatest{
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-start; 
+  align-items:flex-start;
+  width:90%;
+
+  color:#788EBA;
+  font-size:30px;
+  margin-top:20px;
+}
   .divListContainer{
     display: flex;
     flex-direction: column;
