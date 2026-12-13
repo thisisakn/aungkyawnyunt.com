@@ -10,6 +10,7 @@
     "test:e2e": "jest -c jest.integration.config.ts --forceExit --detectOpenHandles  --watchAll --maxWorkers=1",
     "test:watch": "jest -c jest.all.config.ts --forceExit --detectOpenHandles  --watchAll --maxWorkers=1",
     "test": "jest -c jest.all.config.ts --forceExit --detectOpenHandles  --maxWorkers=1",
+    "backup": "ts-node src/scripts/backup-mocks.ts",
     "migration:insert-user": "ts-node -r tsconfig-paths/register src/migrations/insert-user.ts",
     "migration:insert-category": "ts-node -r tsconfig-paths/register src/migrations/insert-php-category.ts",
     "dev": "nodemon",
