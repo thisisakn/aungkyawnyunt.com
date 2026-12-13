@@ -229,6 +229,7 @@ font-size:20px;
   padding-top:10px;
   padding-bottom: 10px;
   width:98%;
+  overflow-y: auto;
 }
 
 .commandBlock{
@@ -244,6 +245,7 @@ font-size:20px;
   padding-top:10px;
   padding-bottom: 10px;
   width:98%;
+  overflow-y: auto;
 }
 
 @media only screen and (max-width: 600px) {
