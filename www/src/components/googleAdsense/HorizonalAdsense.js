@@ -22,9 +22,9 @@ export default function HorizonalAdsense(...props) {
       >
       </ins>
 
-      {/* <Script>
+      <Script>
         (adsbygoogle = window.adsbygoogle || []).push({ });
-      </Script> */}
+      </Script>
 
       { /* END Square Google Adsense */}
 
