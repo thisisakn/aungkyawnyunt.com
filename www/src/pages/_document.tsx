@@ -7,7 +7,13 @@ const { publicRuntimeConfig } = getConfig();
 export default function Document() {
   return (
     <Html lang="en">
-      <Head />
+      <Head>
+        <script
+          async
+          src={"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}
+          crossOrigin="anonymous"
+        />
+      </Head>
       <body>
         <Main />
         <NextScript />
@@ -30,14 +36,6 @@ export default function Document() {
 
           gtag('config', '${publicRuntimeConfig.NEXT_PUBLIC_GA_MEASUREMENT_ID}');
         `}
-        </Script>
-
-        <Script
-          id='GoogleAdsense'
-          async
-          src={"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}
-          crossOrigin="anonymous"
-        >
         </Script>
 
         {/* <script
