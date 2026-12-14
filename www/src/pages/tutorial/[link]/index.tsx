@@ -207,9 +207,12 @@ export default function Index(props: IProps) {
                 />
               </div>
               <div className={styles.ArticleDetailHeaderInnerRightAuthorDetail}>
-                <label>Author : Aung Kyaw Nyunt</label>
-                <label>Software Enginner</label>
-                <label>Contact : aungkyawnyunt2004@gmail.com</label>
+                <label>Author : Aung Kyaw Nyunt (Alex)</label><br/>
+
+                <label>Technical Lead | Senior Software Engineer | Software Architect | Cloud Engineering | Generative AI & LLMs</label><br/>
+               
+                <Link key="aungkyawnyunt2004@gmail.com" href="mailto:aungkyawnyunt2004@gmail.com" className="email" >aungkyawnyunt2004@gmail.com</Link>
+                
               </div>
             </div>
           </div>

@@ -31,6 +31,10 @@ a {
   min-height:2px;
 }
 
+.email{
+  color:#2493DC;
+  font-size: 14px;
+}
 @media only screen and (max-width: 600px) {
   .componentArticleContainer{
     display:flex;
