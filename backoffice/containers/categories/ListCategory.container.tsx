@@ -1,10 +1,7 @@
 
 import React from "react";
-import Image from 'next/image'
-import getConfig from 'next/config';
-const { publicRuntimeConfig } = getConfig();
 
-import { TArticle, TCategory } from '@/types';
+import {  TCategory } from '@/types';
 import { dateFormat } from '@/utility/dateformat.function';
 import MainLayout from '@/layouts';
 
@@ -16,8 +13,8 @@ import Btn from '@/components/buttons/btn.component';
 import styles from '@/styles/page.list.module.css';
 
 const OrderBy = [
-  { "value": 1, "name": "Article ID" },
-  { "value": 2, "name": "Article Title" },
+  { "value": 1, "name": "Category ID" },
+  { "value": 2, "name": "Category Name" },
   { "value": 3, "name": "Creation Date" }
 ];
 
@@ -26,28 +23,21 @@ export default function CategoryListContainer({ ...props }) {
   console.log('categoryList=>',categoryList)
   const { data, paginate={} } = categoryList;
   console.log('data=>',data)
-  const categoryRow = data.map((x: TCategory, i: number) => {
+  const categoriesRow = data.map((x: TCategory, i: number) => {
     // const categories = x.categories.map((category: TCategory) => {
     //   return <div key={'category' + category._id}>{category.name}</div>
     // })
 
     const starIcon = <i className={"far fa-star"} style={{ fontSize: 20, color: 'var(--theme)' }}></i>
+    const parentCategories = x?.parentCategory?.map((pCategory: TCategory, pIndex: number)=> pCategory.name) || '';
     return (
       <tr key={"keytr" + i}>
         <td style={{ width: "13%" }}>{x._id}</td>
-        <td style={{ width: "7%" }}>&nbsp;&nbsp;
-          <Image
-            src={publicRuntimeConfig.NEXT_PUBLIC_ImageDomain + x.image}
-            width={50}
-            height={50}
-            alt={x.name}
-          /></td>
-        <td style={{ width: "20%" }}>&nbsp;&nbsp;{x.title}</td>
-        {/* <td style={{ textAlign: 'center', width: 80 }}> {categories}</td> */}
-        {/* <td style={{ textAlign: 'center', width: 35 }}> {x.isFeatured ? starIcon : ''}</td> */}
-        {/* <td style={{ textAlign: 'center', width: 50 }}> {x.hitCount || 0}</td> */}
-        <td style={{ textAlign: 'center', width: '15%' }}> {dateFormat(x.createdAt, "yyyy-MM-dd h:mm tt")}</td>
-        <td style={{ width: "12%" }}>&nbsp;&nbsp;{dateFormat(x.updatedAt, "yyyy-MM-dd h:mm tt")}</td>
+        <td style={{ width: "7%" }}>{x.name}</td>
+        <td style={{ width: "20%" }}>{x.description}</td>
+        <td style={{ textAlign: 'center', width: '15%' }}> {parentCategories}</td>
+        <td style={{ width: "12%" }}>&nbsp;&nbsp;{dateFormat(x.updated_at || new Date(), "yyyy-MM-dd h:mm tt")}</td>
+        <td style={{ width: "12%" }}>&nbsp;&nbsp;{dateFormat(x.created_at|| new Date(), "yyyy-MM-dd h:mm tt")}</td>
         <td style={{ padding: 5, width: '10%' }}>
           <div style={{ marginBottom: 5 }}>
             <Btn
@@ -56,7 +46,7 @@ export default function CategoryListContainer({ ...props }) {
               icon="info-circle"
               clickEvent={() => {
                 controller.setShowLoadingBox(true);
-                document.location = `/articles/${x._id}`;
+                document.location = `/categories/${x._id}`;
               }}
             />
           </div>
@@ -120,18 +110,16 @@ export default function CategoryListContainer({ ...props }) {
             <thead>
               <tr>
                 <th>#ID</th>
-                <th>Image</th>
-                <th>Title</th>
-                <th>Category(ies)</th>
-                <th>Featured</th>
-                <th>Hit Count</th>
-                <th>Created At</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Parent Category</th>
                 <th>Updated At</th>
-                <th >Action </th>
+                <th>Created At</th>
+                <th>Action</th>
               </tr>
             </thead>
             <tbody>
-              {categoryRow}
+              {categoriesRow}
             </tbody>
           </table>
 

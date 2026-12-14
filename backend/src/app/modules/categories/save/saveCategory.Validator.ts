@@ -33,6 +33,7 @@ export class saveCategoryValidator extends Validator {
     const result = await this.isValidate();
 
     if (!result) {
+      console.error('category validation=>',this.message())
       throw {
         code: 400,
         // msg: this.message()

@@ -96,7 +96,7 @@ export default function CategoryListController({ categoryList, query }: IProps) 
       },
 
       onSearchClick: () => {
-        document.location = `categories?pageAt=1&searchWord=${controller.searchWord}`
+        document.location = `categories?pageAt=1&searchWord=${controller.searchWord||""}`
       },
       onPaginateClick: (e: React.MouseEvent<HTMLElement>, i: number) => {
         e.preventDefault();

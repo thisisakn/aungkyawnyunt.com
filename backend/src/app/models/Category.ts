@@ -7,9 +7,9 @@ export interface ICategory {
   description: string,
   meta: string,
   parent_id: number,
-  created_at: string,
-  updated_at: string,
-  deleted_at: string
+  created_at: Date,
+  updated_at: Date,
+  deleted_at: Date
 }
 
 export default class Category extends MongodbModel {

@@ -6,6 +6,7 @@ import saveCategory,{saveCategoryValidator} from '@/app/modules/categories/save/
 import GetCategories from '@/app/modules/categories/getCategoryList/GetCategoryList';
 
 export default class CategoryDashboardController {
+  
   @Validate<saveCategoryValidator>(saveCategoryValidator)
   static async saveCategory(req: Request, res: Response) {
     const { _id, name, description, meta, parent_id } = req.body;
@@ -25,6 +26,7 @@ export default class CategoryDashboardController {
 
     res.status(HTTP_STATUS_CODE.OK).json(result)
   }
+
   static async getCategoryListPagination(req: Request, res: Response) {
 
     const { pageAt, searchWord } = req.body;

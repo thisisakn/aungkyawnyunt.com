@@ -56,7 +56,8 @@ export class MongodbModel {
     //   const record = await doc.insertOne(data as TSchema<T>);
     //   return { ...data, _id: record.insertedId };
     // }
-    const record = await doc.insertOne(data as TSchema<T>);
+    const created_at:Date = new Date();
+    const record = await doc.insertOne({ ...data, created_at });
     return { ...data, _id: record.insertedId };
   }
 
@@ -92,7 +93,8 @@ export class MongodbModel {
   async update<T>(data: TSchema<T>, _id: ObjectId) {
     const doc: Collection = await getCollection(this.constructor.name)
     const options = { upsert: false };
-    await doc.updateOne({ "_id": new ObjectId(_id) }, { $set: data }, options);
+    const updated_at = new Date();
+    await doc.updateOne({ "_id": new ObjectId(_id) }, { $set: {...data,updated_at} }, options);
     return { ...data, _id };
   }
 

@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from "react";
 import Link from 'next/link'
 
-import Pagination from 'AdminDashboard/components/pagination/paginate';
-import SearchBox from 'AdminDashboard/components/searchbox/search';
-import Btn from 'AdminDashboard/components/buttons/btn';
+import Pagination from '@/components/pagination/paginate.component';
+import SearchBox from '@/components/searchbox/search.component';
+import Btn from '@/components/buttons/btn.component';
 
-import {getData} from 'AdminDashboard/functions/ajax';
+import {getData} from '@/utility/ajax.function';
 
-import styles from 'AdminDashboard/styles/components/categorypicker';
+import styles from '@/styles/components/categorypicker.module.css';
 
 
 export default function CategoryPicker({ ...props }) {
