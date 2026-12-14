@@ -9,10 +9,8 @@ export default function Document() {
     <Html lang="en">
       <Head>
         <Script
-          id="google-adsense"
           async
-          strategy="afterInteractive"
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_GAdsense_Client}`}
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}`}
           crossOrigin="anonymous"
         />
       </Head>
@@ -40,12 +38,6 @@ export default function Document() {
           gtag('config', '${publicRuntimeConfig.NEXT_PUBLIC_GA_MEASUREMENT_ID}');
         `}
         </Script>
-
-        {/* <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
-          crossOrigin="anonymous"
-        ></script> */}
 
         {/* <Script id="facebook" strategy="afterInteractive">
           {`

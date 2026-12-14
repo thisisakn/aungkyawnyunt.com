@@ -25,7 +25,6 @@ export default function Tutorial({ ...props }) {
       {element.name}
     </Link>
   });
-console.log('IMAGE_Domain + item.image=>',IMAGE_Domain +'articles/'+ item.image)
   const IMAGE_LINK = IMAGE_Domain + 'articles/'+item.image;
   return (
     <div className={styles.mainContainer}>
