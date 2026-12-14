@@ -16,7 +16,7 @@ export default function HorizonalAdsense(...props) {
       <ins className="adsbygoogle horizonalAds"
         style={{ display: 'block' }}
         data-ad-client={publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}
-        data-ad-slot="6293584643"
+        data-ad-slot="1481777941"
         data-ad-format="auto"
         data-full-width-responsive="true"
       >

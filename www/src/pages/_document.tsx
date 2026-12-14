@@ -32,19 +32,19 @@ export default function Document() {
         `}
         </Script>
 
-        {/* <Script
+        <Script
           id='GoogleAdsense'
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8018701717083970"
+          src={"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}
           crossOrigin="anonymous"
         >
-        </Script> */}
+        </Script>
 
-        <script
+        {/* <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
           crossOrigin="anonymous"
-        ></script>
+        ></script> */}
 
         {/* <Script id="facebook" strategy="afterInteractive">
           {`
