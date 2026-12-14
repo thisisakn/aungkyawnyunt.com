@@ -27,8 +27,11 @@ a {
 }
 
 .bodyAdvertisement{
-  width:100%;
-  min-height:2px;
+ display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 20px 0;
+  text-align: center;
 }
 
 .email{
@@ -285,7 +288,11 @@ a {
 @media(min-width: 500px) { .example_responsive_1 { width: 468px; height: 60px; } }
 @media(min-width: 800px) { .example_responsive_1 { width: 728px; height: 90px; } }
 
-.horizonalAds{width:80vw;}
+.horizonalAds{
+  display: block;
+  width: 100%;
+  min-width: 250px;
+}
 .squardAds{
   width:300px;
 }
