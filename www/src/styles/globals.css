@@ -27,15 +27,12 @@ a {
 }
 
 .bodyAdvertisement{
- display: block;
-  width: 100%;
-  min-width: 0;
-  margin: 20px 0;
-  text-align: center;
+  width:100%;
+  min-height:2px;
 }
 
 .email{
-  color:#2493DC;
+  color:#788eba;
   font-size: 14px;
 }
 @media only screen and (max-width: 600px) {
@@ -288,11 +285,7 @@ a {
 @media(min-width: 500px) { .example_responsive_1 { width: 468px; height: 60px; } }
 @media(min-width: 800px) { .example_responsive_1 { width: 728px; height: 90px; } }
 
-.horizonalAds{
-  display: block;
-  width: 100%;
-  min-width: 250px;
-}
+.horizonalAds{width:80vw;}
 .squardAds{
   width:300px;
 }
