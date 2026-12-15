@@ -13,6 +13,7 @@ export default function Document() {
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${publicRuntimeConfig.NEXT_PUBLIC_GAdsense_Client}`}
           crossOrigin="anonymous"
         />
+        <meta name="google-adsense-account" content="ca-pub-1373170212276664"></meta>
       </Head>
       <body>
         <Main />
