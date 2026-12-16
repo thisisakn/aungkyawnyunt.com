@@ -13,7 +13,7 @@ import styles from 'app/styles/Home.module.css';
 
 import { TApiResponse, ITutorial } from 'app/types';
 import { RestApi } from 'app/utility/RestApi';
-import HorizonalAdsense from 'app/components/googleAdsense/HorizonalAdsense'
+// import HorizonalAdsense from 'app/components/googleAdsense/HorizonalAdsense'
 
 interface IServerSideProps {
   query: {
