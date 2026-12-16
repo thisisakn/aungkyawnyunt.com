@@ -23,7 +23,8 @@ export default function HorizonalAdsense(...props) {
       >
       </ins>
 
-      <Script>
+      <Script
+      id='HorizonalAds'>
         (adsbygoogle = window.adsbygoogle || []).push({ });
       </Script>
 
