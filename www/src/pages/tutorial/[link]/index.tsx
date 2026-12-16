@@ -223,9 +223,9 @@ export default function Index(props: IProps) {
       <div className="bodyAdvertisement">
 
       </div>
-      <div>
+      {/* <div>
         <HorizonalAdsense />
-      </div>
+      </div> */}
       {/* Start Body */}
       <div className={styles.ArticleDetailBody}>
         <div className={styles.ArticleDetailBodyInner}>

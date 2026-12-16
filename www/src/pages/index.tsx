@@ -241,7 +241,7 @@ function Home({ serverSideData }: IProps) {
           <div className={styles.divTitleLatest}>
             My Tutorials
           </div>
-          <HorizonalAdsense currentPath="testAdsense" />
+          {/* <HorizonalAdsense currentPath="testAdsense" /> */}
           <div className={styles.divListContainer} >
             {ElementList}
           </div>
