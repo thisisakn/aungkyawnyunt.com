@@ -10,9 +10,9 @@ export interface ITutorial {
   description: string
   articleDetails: { articleDetailId: ObjectId }[]
   categories?: { categoryId: ObjectId }[]
-  createdAt: Date,
-  updatedAt: Date,
-  deletedAt: Date,
+  createdAt: Date
+  updatedAt?: Date
+  deletedAt?: Date
 }
 
 export default class Tutorial extends MongodbModel {

@@ -15,7 +15,7 @@ export interface IUser {
     street: string
   }
   createdAt: Date
-  updatedAt: Date
+  updatedAt?: Date
   deletedAt?: Date
 }
 

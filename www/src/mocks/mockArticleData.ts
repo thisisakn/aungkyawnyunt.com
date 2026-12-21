@@ -10,7 +10,7 @@ export type MockArticleCategory = {
   image: string;
   description: string;
   meta: string;
-  parent_id: number;
+  parent_id: number | string;
   deleted_at: string;
 };
 

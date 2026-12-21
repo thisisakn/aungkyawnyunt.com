@@ -9,7 +9,7 @@ export interface IArticleDetail {
   value: string
   after_description?: string
   createdAt: Date
-  updatedAt: Date
+  updatedAt?: Date
   deletedAt?: Date
 }
 
