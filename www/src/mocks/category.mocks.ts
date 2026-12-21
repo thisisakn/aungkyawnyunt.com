@@ -4,9 +4,15 @@ export const mockCategories = [
       "$oid": "6724fc9c34248f82a9c712df"
     },
     "name": "AWS",
-    "description": "As many of you may know, AWS stands for Amazon Web Services, a subsidiary of Amazon that offers on-demand cloud computing platforms to individuals, businesses, and government entities.<br/>In this section, I look forward to sharing my real-life experiences with AWS to provide valuable insights.",
-    "meta": "aws tutorial. ecs ec2 tutorial. amazon web service tutorial",
-    "parent_id": 0
+    "description": "Programming AWS",
+    "meta": "",
+    "parent_id": "6724fce634248f82a9c712e2",
+    "updated_at": {
+      "$date": "2026-12-14T14:32:32.183Z"
+    },
+    "created_at": {
+      "$date": "2026-12-14T14:32:32.183Z"
+    }
   },
   {
     "_id": {

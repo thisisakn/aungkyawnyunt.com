@@ -87,14 +87,14 @@ function Home({ serverSideData }: IProps) {
             </div>
 
             {/* Start Banner Address */}
-            <div className={styles.bannerDivAddress}>
+            {/* <div className={styles.bannerDivAddress}>
               <div className={styles.bannerRowIcon}>
                 <i className="fas fa-mobile-alt" />
               </div>
               <div className={styles.bannerAddressDetail} >
                 +66 660609210
               </div>
-            </div>
+            </div> */}
 
             <div className={styles.bannerDivAddress} >
               <div className={styles.bannerRowIcon}>

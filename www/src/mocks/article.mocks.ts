@@ -1087,7 +1087,7 @@ export const mockArticles = [
     "createdAt": {
       "$date": "2024-11-19T16:30:25.518Z"
     },
-    "image": "1732033823325-How-to-deploy-a-Next.js-application-from-GitHub-to-Vercel.png",
+    "image": "1732033823325-How-to-deploy-a-Next.js-application-from-GitHub-to-Vercel.svg",
     "intro": "Deployment from GitHub into Vercel is super duper eazy.",
     "isFeatured": false,
     "link": "How-to-deploy-a-Next.js-application-from-GitHub-to-Vercel",
@@ -1104,7 +1104,10 @@ export const mockArticles = [
         }
       }
     ],
-    "hitCount": 893
+    "hitCount": 898,
+    "updated_at": {
+      "$date": "2026-12-14T17:33:19.421Z"
+    }
   },
   {
     "_id": {
@@ -1283,7 +1286,10 @@ export const mockArticles = [
       "$date": "2026-12-07T11:00:59.968Z"
     },
     "isFeatured": false,
-    "hitCount": 34
+    "hitCount": 35,
+    "updated_at": {
+      "$date": "2026-12-14T17:30:15.375Z"
+    }
   },
   {
     "_id": {
@@ -1294,7 +1300,7 @@ export const mockArticles = [
     "metaTag": "Docker For Beginner",
     "intro": "Here's a beginner-friendly Docker Tutorial to get you started. Docker is an essential tool for creating, deploying, and running applications in isolated containers. It simplifies the development and deployment process by allowing you to package your application and its dependencies into a container that can run consistently across different environments.",
     "description": "<b>What is Docker?</b>\n\nDocker is an open-source platform that automates the deployment of applications inside lightweight containers. \nContainers are isolated environments that can run an application and all its dependencies. \nDocker helps developers to build, ship, and run applications consistently across various environments.\nIn this tutorial, we will:\n\n    <ul><li>Install Docker on your local machine.</li>\n    <li>Create a Dockerfile for a Node.js application.</li>\n    <li>Build a Docker image for the application.</li>\n    <li>Run a container from the Docker image.</li>\n    <li>Push the Docker image to Docker Hub (optional).</li>\n    <li>Use Docker Compose for multi-container applications (optional).</li></ul>",
-    "image": "1731604975601-docker-for-beginner.png",
+    "image": "1731604975601-docker-for-beginner.svg",
     "link": "Docker-For-Beginner",
     "categories": [
       {
@@ -1417,7 +1423,10 @@ export const mockArticles = [
       "$date": "2024-11-14T18:12:15.867Z"
     },
     "isFeatured": false,
-    "hitCount": 9
+    "hitCount": 25,
+    "updated_at": {
+      "$date": "2026-12-14T17:41:15.352Z"
+    }
   },
   {
     "_id": {
@@ -1763,7 +1772,7 @@ export const mockArticles = [
     "metaTag": "Tutorial For How to Implement Next.js to integrate Google Analytics.",
     "intro": "This tutorial will be covering how to add Google Analytics to your Next.js application.",
     "description": "The implementation is straightforward and doesn't require any third-party library.\nWe are going to use new NextJS feature <i>`Script Component`</i>. For it to work you will need NextJs version 11.",
-    "image": "google-analytics-with-nextjs.png",
+    "image": "672a5167618bc4530d83142c-google-analytics-with-nextjs.svg",
     "link": "google-analytics-with-next-js",
     "categories": [
       {
@@ -1861,7 +1870,10 @@ export const mockArticles = [
       "$date": "2024-11-05T17:09:59.550Z"
     },
     "isFeatured": true,
-    "hitCount": 1
+    "hitCount": 3,
+    "updated_at": {
+      "$date": "2026-12-14T17:41:15.355Z"
+    }
   },
   {
     "_id": {
@@ -2481,7 +2493,10 @@ export const mockArticles = [
       }
     ],
     "isFeatured": true,
-    "hitCount": 55
+    "hitCount": 68,
+    "updated_at": {
+      "$date": "2026-12-14T17:28:31.178Z"
+    }
   },
   {
     "_id": {
@@ -2564,8 +2579,11 @@ export const mockArticles = [
         }
       }
     ],
-    "hitCount": 41,
-    "isFeatured": true
+    "hitCount": 42,
+    "isFeatured": true,
+    "updated_at": {
+      "$date": "2026-12-16T16:20:48.736Z"
+    }
   },
   {
     "_id": {
@@ -2935,6 +2953,151 @@ export const mockArticles = [
       {
         "articleDetailId": {
           "$oid": "6b1d83b408f3f569179dddb2"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b293c4f850c33a0b1ae03cd"
+    },
+    "title": "PM2 Learning Guide: Beginner to Advanced",
+    "status": 1,
+    "metaTag": "PM2 Learning Guide: Beginner to Advanced",
+    "intro": "A practical guide to managing Node.js applications in development and production",
+    "description": "What you will learn\n• Install PM2 and manage Node.js processes.\n• Work with logs, monitoring, ecosystem configuration, and environment variables.\n• Understand cluster mode, graceful shutdown, memory limits, and automatic restarts.\n• Configure startup after reboot and integrate PM2 into Jenkins CI/CD.\n• Understand how PM2 fits alongside Nginx, Docker, databases, and Kubernetes",
+    "image": "1797864477662-PM2-learning-guide-beginner-to-advanced.svg",
+    "link": "PM2-Learning-Guide:-Beginner-to-Advanced",
+    "isFeatured": false,
+    "hitCount": 25,
+    "createdAt": {
+      "$date": "2026-12-21T14:48:47.373Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-21T14:50:32.533Z"
+    },
+    "created_at": {
+      "$date": "2026-12-21T14:48:47.374Z"
+    },
+    "updated_at": {
+      "$date": "2026-12-21T15:13:50.109Z"
+    },
+    "categories": [
+      {
+        "categoryId": {
+          "$oid": "6724fce634248f82a9c712e2"
+        }
+      }
+    ],
+    "articleDetails": [
+      {
+        "articleDetailId": {
+          "$oid": "6b293d1f850c33a0b1ae03ce"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293d94850c33a0b1ae03cf"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293dec850c33a0b1ae03d0"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293dfd850c33a0b1ae03d1"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293e43850c33a0b1ae03d2"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293eb8850c33a0b1ae03d3"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293f5c850c33a0b1ae03d4"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293fa7850c33a0b1ae03d5"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293fd7850c33a0b1ae03d6"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b293fe8850c33a0b1ae03d7"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294005850c33a0b1ae03d8"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294023850c33a0b1ae03d9"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294033850c33a0b1ae03da"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b29404a850c33a0b1ae03db"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294063850c33a0b1ae03dc"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294089850c33a0b1ae03dd"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b2940a0850c33a0b1ae03de"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b2940ac850c33a0b1ae03df"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b2940df850c33a0b1ae03e0"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294119850c33a0b1ae03e1"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294144850c33a0b1ae03e2"
+        }
+      },
+      {
+        "articleDetailId": {
+          "$oid": "6b294178850c33a0b1ae03e3"
         }
       }
     ]

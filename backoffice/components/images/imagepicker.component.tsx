@@ -59,7 +59,7 @@ export default function ImagePicker({ ...props }) {
         style={{ display: "none" }}
         ref={inputFileRef}
         name="pickerImg"
-        accept="image/png, image/jpeg"
+        accept="image/png, image/jpeg, image/svg+xml"
       />
       <div
         className={`${styles.container}`}
