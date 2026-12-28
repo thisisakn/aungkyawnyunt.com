@@ -1761,7 +1761,10 @@ export const mockArticles = [
     "updatedAt": {
       "$date": "2024-11-10T17:35:51.004Z"
     },
-    "hitCount": 1
+    "hitCount": 2,
+    "updated_at": {
+      "$date": "2026-12-28T16:29:05.518Z"
+    }
   },
   {
     "_id": {
@@ -2969,7 +2972,7 @@ export const mockArticles = [
     "image": "1797864477662-PM2-learning-guide-beginner-to-advanced.svg",
     "link": "PM2-Learning-Guide:-Beginner-to-Advanced",
     "isFeatured": false,
-    "hitCount": 25,
+    "hitCount": 27,
     "createdAt": {
       "$date": "2026-12-21T14:48:47.373Z"
     },
@@ -2980,7 +2983,7 @@ export const mockArticles = [
       "$date": "2026-12-21T14:48:47.374Z"
     },
     "updated_at": {
-      "$date": "2026-12-21T15:13:50.109Z"
+      "$date": "2026-12-26T06:53:58.504Z"
     },
     "categories": [
       {
