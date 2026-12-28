@@ -24,6 +24,13 @@ The `pages/api` directory is mapped to `/api/*`. Files in this directory are tre
 
 This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Local backend API
+
+The local article detail API at port 4000 forwards requests to the backend. Set
+`BACKEND_API_BASE_URL` to the backend base URL (for example,
+`http://localhost:9090/`). For the reverse-shell article, command detail fields
+are replaced with a safe placeholder.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
